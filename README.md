@@ -22,7 +22,7 @@ windows, the other resets all damage meters.
 ## Install
 
 1. Download `DmgMeterControl-vX.Y.Z.zip` from the
-   [releases](https://github.com/tf4482/DmgMeterControl/releases) (or CurseForge, Wago).
+   [releases](https://github.com/tf4482/DmgMeterControl/releases) (or CurseForge).
 2. Unzip it into `World of Warcraft/_forever_/Interface/AddOns/`.
 3. Restart the game or type `/reload`.
 
