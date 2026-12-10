@@ -6,6 +6,7 @@
 ## IconTexture: Interface/Icons/Ability_DualWield
 ## SavedVariables: DmgMeterControlDB
 ## SavedVariablesPerCharacter: DmgMeterControlCharDB
+## X-Curse-Project-ID: 1865393
 
 Output.lua
 Store.lua
