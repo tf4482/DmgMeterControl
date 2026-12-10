@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: DmgMeterControl
+## Notes: Hotkeys to show or hide and reset Blizzard's damage meters
+## Author: tf4482
+## Version: @project-version@
+## IconTexture: Interface/Icons/Ability_DualWield
+## SavedVariables: DmgMeterControlDB
+## SavedVariablesPerCharacter: DmgMeterControlCharDB
+
+Output.lua
+Store.lua
+Settings.lua
+Slash.lua
+DmgMeterControl.lua
