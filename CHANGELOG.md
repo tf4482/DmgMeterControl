@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- Key binding and `/dmc toggle` to show or hide all Blizzard damage meters.
+- Key binding and `/dmc reset` to reset all Blizzard damage meters.
+- Settings page with both key bindings and the "Per character" checkbox.
