@@ -10,10 +10,9 @@ windows, the other resets all damage meters.
 - **Reset** - one key clears all damage meter sessions.
 - **Key bindings** - both keys are set in Options > Keybindings > DmgMeterControl or on
   the settings page.
-- **Remembered** - settings are saved per account, or per character with one checkbox;
-  default is off.
-- **Settings page** - all options in the game menu under Options > AddOns, also opened
-  from the addon compartment menu.
+- **Settings page** - both key bindings in the game menu under Options > AddOns, also
+  opened from the addon compartment menu; whether they apply per character is set by the
+  game's own key binding option.
 - **Chat commands** - every action can also be run by slash command.
 
 ## Screenshots
@@ -33,8 +32,6 @@ windows, the other resets all damage meters.
 /dmc                  show the current state
 /dmc toggle           show or hide all damage meters
 /dmc reset            reset all damage meters
-/dmc character on     use settings for this character only
-/dmc character off    use the account settings again
 /dmc debug on         show what the addon does, until /reload
 /dmc config           open the settings page
 /dmc help             list all commands
