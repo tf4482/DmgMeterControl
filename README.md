@@ -16,6 +16,10 @@ windows, the other resets all damage meters.
   from the addon compartment menu.
 - **Chat commands** - every action can also be run by slash command.
 
+## Screenshots
+
+![Key bindings in Options > Keybindings](docs/keybindings.png)
+
 ## Install
 
 1. Download `DmgMeterControl-vX.Y.Z.zip` from the
