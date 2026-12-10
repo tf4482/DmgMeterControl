@@ -1,0 +1,9 @@
+<!-- Key bindings in their own section of Options > Keybindings; each calls the slash command -->
+<Bindings>
+  <Binding name="DMGMETERCONTROL_TOGGLE" category="DmgMeterControl">
+    SlashCmdList.DMGMETERCONTROL("toggle")
+  </Binding>
+  <Binding name="DMGMETERCONTROL_RESET" category="DmgMeterControl">
+    SlashCmdList.DMGMETERCONTROL("reset")
+  </Binding>
+</Bindings>
